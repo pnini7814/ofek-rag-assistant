@@ -1,0 +1,9 @@
+numpy
+rank-bm25
+pydantic
+anthropic
+google-genai  # only for --llm gemini
+sentence-transformers
+# optional, only with EMBED_BACKEND=voyage:
+# voyageai
+truststore  # lets Python trust an HTTPS filter (e.g. NetFree) through the system certificate store

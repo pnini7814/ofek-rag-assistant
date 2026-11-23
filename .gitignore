@@ -1,0 +1,12 @@
+# embedding cache (not part of the submission, rebuilt automatically)
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# keys never go into git
+.env
+*.key
